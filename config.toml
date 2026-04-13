@@ -1,0 +1,9 @@
+[[display]]
+rss_url="https://averdade.org.br/feed"
+ascii_style="\\033[1;91m"
+ascii_file="./title"
+article_amount=7
+start_phrase="\\033[1;91mUm jornal dos trabalhadores na luta pelo socialismo\\033[0m"
+end_phrase="\\033[1;91mLeia e divulgue, jornal A Verdade\\033[0m"
+title_color="\\033[31m"
+detail_color="\\033[90m"
